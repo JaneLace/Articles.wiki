@@ -26,6 +26,6 @@ Q: If I introduce these two, and they get married, but one day they get divorced
 
 A: Stop it, just stop it.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fumCg_Lb9s4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[https://www.youtube.com/watch?v=fumCg_Lb9s4](https://www.youtube.com/watch?v=fumCg_Lb9s4)
 
 Article Source: [https://pushroi.com/stop-overcomplicating-introductions/](https://pushroi.com/stop-overcomplicating-introductions/)
